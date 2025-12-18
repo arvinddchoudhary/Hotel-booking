@@ -25,8 +25,8 @@ This project is a Hotel Booking System built using **Spring Boot**, **Spring Sec
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/hotel-booking-system.git
-cd hotel-booking-system
+git clone https://github.com/yourusername/hotel-booking.git
+cd hotel-booking
 ```
 
 ### 2. Setup MySQL Database
